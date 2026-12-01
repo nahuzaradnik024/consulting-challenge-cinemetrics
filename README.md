@@ -58,8 +58,8 @@ Proyecto finalizado a espera de revision del cliente
 
 1. Crear un entorno virtual de Python.
 2. Instalar las dependencias con `pip install -r requirements.txt`.
-3. Copiar `.env.example` como `.env` y completar las claves de API propias.
-4. Ejecutar los notebooks en el orden numérico indicado. El notebook `06_sentimiento_automatizado.ipynb` descarga y conserva las reseñas, genera `data/processed/minecraft_reviews_sentiment.csv` y exporta dos gráficos.
+3. Copiar `.env.example` como `.env` y completar las claves de API propias si se desea repetir la extracción. El análisis de sentimiento puede ejecutarse con el JSON raw ya incluido.
+4. Ejecutar los notebooks en el orden numérico indicado. El notebook `06_sentimiento_automatizado.ipynb` descarga o reutiliza las reseñas, genera `data/processed/minecraft_reviews_sentiment.csv` y exporta dos gráficos.
 
 ## Limitaciones iniciales
 
